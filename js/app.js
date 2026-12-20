@@ -1,116 +1,54 @@
 (function () {
     'use strict';
 
-    // =========================================
-    // PRELOADER (skip on repeat visits)
-    // =========================================
-    var loader = document.getElementById('loader');
-    var loaderNumber = document.getElementById('loader-number');
-    var loaderLine = loader.querySelector('.loader-line');
-    var hasVisited = sessionStorage.getItem('visited');
+    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    function hideLoader(andThen) {
-        gsap.to(loader, {
-            yPercent: -100,
-            duration: 1,
-            ease: 'power3.inOut',
-            delay: 0.2,
-            onComplete: function () {
-                loader.style.display = 'none';
-                andThen();
-            }
-        });
+    // Reduced motion (or missing animation libs): show everything immediately.
+    var staticMode = reduceMotion || typeof gsap === 'undefined';
+    if (staticMode) {
+        document.documentElement.classList.remove('js');
     }
 
-    if (hasVisited) {
-        loader.style.display = 'none';
-        startPageAnimations();
-    } else {
-        var progress = { val: 0 };
-        gsap.to(progress, {
-            val: 100,
-            duration: 2.2,
-            ease: 'power2.inOut',
-            onUpdate: function () {
-                var v = Math.round(progress.val);
-                loaderNumber.textContent = v;
-                loaderLine.style.width = v + '%';
-            },
-            onComplete: function () {
-                sessionStorage.setItem('visited', '1');
-                hideLoader(startPageAnimations);
-            }
+    // Anchor links: native smooth scroll (CSS scroll-behavior + scroll-padding
+    // handles the offset under the fixed nav). No scroll hijacking.
+
+    // =========================================
+    // THEME (light / dark). Initial theme is set inline in <head> before paint.
+    // =========================================
+    var root = document.documentElement;
+    var themeToggle = document.getElementById('theme-toggle');
+
+    function storedTheme() {
+        try { return localStorage.getItem('theme'); } catch (e) { return null; }
+    }
+    function applyTheme(theme, animate) {
+        if (animate && !reduceMotion) {
+            root.classList.add('theme-switching');
+            window.setTimeout(function () { root.classList.remove('theme-switching'); }, 400);
+        }
+        root.setAttribute('data-theme', theme);
+        if (themeToggle) {
+            themeToggle.setAttribute('aria-label', theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
+        }
+    }
+    applyTheme(root.getAttribute('data-theme') || 'light', false);
+
+    if (themeToggle) {
+        themeToggle.addEventListener('click', function () {
+            var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+            applyTheme(next, true);
+            try { localStorage.setItem('theme', next); } catch (e) {}
         });
     }
-
-    // =========================================
-    // SMOOTH SCROLL (LENIS)
-    // =========================================
-    var lenis;
-    if (typeof Lenis !== 'undefined') {
-        lenis = new Lenis({
-            duration: 1.2,
-            easing: function (t) { return Math.min(1, 1.001 - Math.pow(2, -10 * t)); },
-            orientation: 'vertical',
-            smoothWheel: true
-        });
-        lenis.on('scroll', ScrollTrigger.update);
-        gsap.ticker.add(function (time) { lenis.raf(time * 1000); });
-        gsap.ticker.lagSmoothing(0);
+    // Follow the OS setting until the visitor picks a theme themselves
+    if (window.matchMedia) {
+        var mq = window.matchMedia('(prefers-color-scheme: dark)');
+        var onSchemeChange = function (e) {
+            if (!storedTheme()) applyTheme(e.matches ? 'dark' : 'light', true);
+        };
+        if (mq.addEventListener) mq.addEventListener('change', onSchemeChange);
+        else if (mq.addListener) mq.addListener(onSchemeChange);
     }
-
-    // Smooth scroll for anchor links (works with Lenis)
-    document.querySelectorAll('a[href^="#"]').forEach(function (link) {
-        link.addEventListener('click', function (e) {
-            var target = document.querySelector(link.getAttribute('href'));
-            if (target) {
-                e.preventDefault();
-                if (lenis) {
-                    lenis.scrollTo(target, { offset: -80 });
-                } else {
-                    target.scrollIntoView({ behavior: 'smooth' });
-                }
-            }
-        });
-    });
-
-    // =========================================
-    // CUSTOM CURSOR
-    // =========================================
-    var cursor = document.getElementById('cursor');
-    var cursorDot = cursor.querySelector('.cursor-dot');
-    var cursorCircle = cursor.querySelector('.cursor-circle');
-    var mouseX = 0, mouseY = 0;
-    var dotX = 0, dotY = 0;
-    var circleX = 0, circleY = 0;
-
-    document.addEventListener('mousemove', function (e) {
-        mouseX = e.clientX;
-        mouseY = e.clientY;
-    });
-
-    function updateCursor() {
-        dotX += (mouseX - dotX) * 0.15;
-        dotY += (mouseY - dotY) * 0.15;
-        circleX += (mouseX - circleX) * 0.08;
-        circleY += (mouseY - circleY) * 0.08;
-
-        cursorDot.style.transform = 'translate(' + dotX + 'px, ' + dotY + 'px)';
-        cursorCircle.style.transform = 'translate(' + circleX + 'px, ' + circleY + 'px)';
-        requestAnimationFrame(updateCursor);
-    }
-    requestAnimationFrame(updateCursor);
-
-    // Cursor hover states
-    document.querySelectorAll('[data-cursor]').forEach(function (el) {
-        el.addEventListener('mouseenter', function () {
-            var type = el.getAttribute('data-cursor');
-            cursor.className = 'cursor is-' + type;
-        });
-        el.addEventListener('mouseleave', function () {
-            cursor.className = 'cursor';
-        });
-    });
 
     // =========================================
     // NAVIGATION
@@ -151,14 +89,21 @@
             }
         });
     }
-    window.addEventListener('scroll', updateActiveNav);
+    function updateNavState() {
+        nav.classList.toggle('scrolled', window.scrollY > 24);
+    }
+    window.addEventListener('scroll', function () {
+        updateActiveNav();
+        updateNavState();
+    }, { passive: true });
+    updateNavState();
 
     // =========================================
-    // PAGE ANIMATIONS (after preloader)
+    // PAGE ANIMATIONS (start immediately: no preloader)
     // =========================================
     function startPageAnimations() {
-        // Show nav
         nav.classList.add('visible');
+        if (staticMode) return;
 
         // Hero animations
         var heroTl = gsap.timeline();
@@ -189,18 +134,6 @@
     function initScrollAnimations() {
         gsap.registerPlugin(ScrollTrigger);
 
-        // Marquee speed on scroll
-        if (lenis) {
-            var marquees = document.querySelectorAll('.marquee-inner');
-            lenis.on('scroll', function (e) {
-                var velocity = e.velocity;
-                var skew = Math.min(Math.max(velocity * 0.4, -3), 3);
-                marquees.forEach(function (m) {
-                    m.style.transform = 'skewX(' + skew + 'deg)';
-                });
-            });
-        }
-
         // Section labels
         document.querySelectorAll('.section-label').forEach(function (el) {
             gsap.to(el, {
@@ -229,23 +162,25 @@
             stagger: 0.12
         });
 
-        // About image reveal
+        // About image reveal: animate the decorative curtain away (the <img>
+        // itself always stays fully visible for crawlers / image search).
         var aboutImage = document.querySelector('.about-image');
         if (aboutImage) {
+            var curtain = aboutImage.querySelector('.image-curtain');
             var imgTl = gsap.timeline({
                 scrollTrigger: { trigger: aboutImage, start: 'top 80%' }
             });
             imgTl
-                .to(aboutImage, {
-                    clipPath: 'inset(0% 0 0 0)',
+                .to(curtain, {
+                    scaleY: 0,
                     duration: 1.2,
                     ease: 'power3.inOut'
                 })
-                .to(aboutImage.querySelector('img'), {
+                .fromTo(aboutImage.querySelector('img'), { scale: 1.2 }, {
                     scale: 1,
                     duration: 1.4,
                     ease: 'power3.out'
-                }, '-=0.8');
+                }, '-=1.1');
         }
 
         // About stats
@@ -297,6 +232,25 @@
             });
         });
 
+        // Case study + lab cards
+        document.querySelectorAll('[data-reveal]').forEach(function (card) {
+            gsap.from(card, {
+                scrollTrigger: { trigger: card, start: 'top 90%' },
+                opacity: 0, y: 40,
+                duration: 0.9,
+                ease: 'power3.out'
+            });
+        });
+
+        // Lab heading lines
+        gsap.to('.lab-heading .line-inner', {
+            scrollTrigger: { trigger: '.lab-heading', start: 'top 85%' },
+            y: 0,
+            duration: 1.1,
+            ease: 'power3.out',
+            stagger: 0.1
+        });
+
         // Contact heading
         gsap.to('.contact-heading .line-inner', {
             scrollTrigger: { trigger: '.contact-heading', start: 'top 80%' },
@@ -334,6 +288,7 @@
     // MAGNETIC BUTTON
     // =========================================
     document.querySelectorAll('.magnetic-btn').forEach(function (btn) {
+        if (staticMode) return;
         btn.addEventListener('mousemove', function (e) {
             var rect = btn.getBoundingClientRect();
             var x = e.clientX - rect.left - rect.width / 2;
@@ -355,11 +310,9 @@
     // =========================================
     document.querySelector('.nav-logo').addEventListener('click', function (e) {
         e.preventDefault();
-        if (lenis) {
-            lenis.scrollTo(0);
-        } else {
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        }
+        window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
     });
+
+    startPageAnimations();
 
 })();

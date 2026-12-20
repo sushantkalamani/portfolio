@@ -3,65 +3,147 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sushant Kalamani — Data Engineer</title>
-    <meta name="description" content="Data Engineer building production pipelines at scale. Pivoting to ML Platform Engineering.">
-    <meta property="og:title" content="Sushant Kalamani — Data Engineer">
-    <meta property="og:description" content="Data Engineer at Plume building production pipelines at scale with Airflow, Spark, and Databricks.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://sushantkalamani.netlify.app">
-    <meta name="robots" content="index, follow">
+    <title>Sushant Kalamani — Data Engineer | Spark, Airflow, Delta Lake &amp; Data Systems</title>
+    <meta name="description" content="Sushant Kalamani is a Data Engineer at Plume building real-time Spark, Airflow and Delta Lake pipelines across 8+ production deployments, agentic developer tooling, and LLM inference experiments. Based in Hyderabad, India.">
     <meta name="author" content="Sushant Kalamani">
-    <meta name="keywords" content="Sushant Kalamani, Data Engineer, Plume, Airflow, Spark, Databricks, ML Platform Engineer, Portfolio">
-    <link rel="canonical" href="https://sushantkalamani.netlify.app">
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <meta name="theme-color" content="#0e0e0e">
-    <link rel="stylesheet" href="css/styles.css">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <link rel="canonical" href="https://sushantkalamani.netlify.app/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="Sushant Kalamani">
+    <meta property="og:locale" content="en_IN">
+    <meta property="og:url" content="https://sushantkalamani.netlify.app/">
+    <meta property="og:title" content="Sushant Kalamani — Data Engineer">
+    <meta property="og:description" content="Data Engineer at Plume: real-time Spark &amp; Airflow pipelines across 8+ production deployments, a code-generated architecture map of 125 repos, and LLM inference experiments.">
+    <meta property="og:image" content="https://sushantkalamani.netlify.app/assets/og-sushant-kalamani.jpg">
+    <meta property="og:image:secure_url" content="https://sushantkalamani.netlify.app/assets/og-sushant-kalamani.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Sushant Kalamani — Data Engineer at Plume">
+    <meta property="profile:first_name" content="Sushant">
+    <meta property="profile:last_name" content="Kalamani">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Sushant Kalamani — Data Engineer">
+    <meta name="twitter:description" content="Real-time Spark &amp; Airflow pipelines, a code-generated architecture map of 125 repos, and LLM inference experiments.">
+    <meta name="twitter:image" content="https://sushantkalamani.netlify.app/assets/og-sushant-kalamani.jpg">
+    <meta name="twitter:image:alt" content="Sushant Kalamani — Data Engineer at Plume">
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=3">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=3">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png?v=3">
+    <link rel="me" href="https://github.com/sushantkalamani">
+    <link rel="me" href="https://www.linkedin.com/in/sushantkalamani/">
+    <meta name="theme-color" content="#f3f4f1" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#101215" media="(prefers-color-scheme: dark)">
+    <meta name="color-scheme" content="light dark">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <script>
+    (function () {
+        var d = document.documentElement, t = null;
+        d.classList.add('js');
+        try { t = localStorage.getItem('theme'); } catch (e) {}
+        if (t !== 'light' && t !== 'dark') {
+            t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        d.setAttribute('data-theme', t);
+    })();
+    </script>
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Structured data: ProfilePage + Person (Google rich results / Knowledge Panel signals) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "ProfilePage",
+          "@id": "https://sushantkalamani.netlify.app/#profilepage",
+          "url": "https://sushantkalamani.netlify.app/",
+          "name": "Sushant Kalamani — Data Engineer",
+          "dateModified": "2026-12-20",
+          "inLanguage": "en",
+          "mainEntity": { "@id": "https://sushantkalamani.netlify.app/#person" },
+          "isPartOf": { "@id": "https://sushantkalamani.netlify.app/#website" }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://sushantkalamani.netlify.app/#website",
+          "url": "https://sushantkalamani.netlify.app/",
+          "name": "Sushant Kalamani",
+          "publisher": { "@id": "https://sushantkalamani.netlify.app/#person" }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://sushantkalamani.netlify.app/#person",
+          "name": "Sushant Kalamani",
+          "givenName": "Sushant",
+          "familyName": "Kalamani",
+          "url": "https://sushantkalamani.netlify.app/",
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://sushantkalamani.netlify.app/assets/sushant-kalamani.jpeg",
+            "width": 1080,
+            "height": 1080,
+            "caption": "Sushant Kalamani, Data Engineer"
+          },
+          "email": "mailto:sushantkalamani@gmail.com",
+          "jobTitle": "Data Engineer",
+          "description": "Data Engineer at Plume building real-time Spark, Airflow and Delta Lake pipelines, agentic developer tooling, and LLM inference experiments.",
+          "worksFor": { "@type": "Organization", "name": "Plume Design", "url": "https://www.plume.com" },
+          "alumniOf": { "@type": "CollegeOrUniversity", "name": "Walchand Institute of Technology" },
+          "hasCredential": { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "B.Tech in Electronics and Computer Engineering", "recognizedBy": { "@type": "CollegeOrUniversity", "name": "Walchand Institute of Technology" } },
+          "address": { "@type": "PostalAddress", "addressLocality": "Hyderabad", "addressCountry": "IN" },
+          "knowsAbout": ["Data Engineering", "Apache Spark", "Scala", "Apache Airflow", "Delta Lake", "Databricks", "Amazon EMR on EKS", "Kubernetes", "AWS", "Google Cloud", "Apache Kafka", "Data Quality", "Incident Response", "Agentic AI", "Model Context Protocol", "LLM Inference", "vLLM", "MLX", "Data Systems", "AI Infrastructure"],
+          "sameAs": [
+            "https://github.com/sushantkalamani",
+            "https://www.linkedin.com/in/sushantkalamani/"
+          ]
+        }
+      ]
+    }
+    </script>
 </head>
 <body>
-    <!-- Preloader -->
-    <div class="loader" id="loader">
-        <div class="loader-inner">
-            <div class="loader-line"></div>
-            <div class="loader-counter">
-                <span id="loader-number">0</span>
-            </div>
-        </div>
-    </div>
-
-    <!-- Custom Cursor -->
-    <div class="cursor" id="cursor">
-        <div class="cursor-dot"></div>
-        <div class="cursor-circle"></div>
-    </div>
-
     <!-- Noise Overlay -->
-    <div class="noise"></div>
+    <div class="noise" aria-hidden="true"></div>
 
     <!-- Navigation -->
-    <nav class="nav" id="nav">
-        <a href="#" class="nav-logo" data-cursor="link">SK</a>
+    <nav class="nav" id="nav" aria-label="Primary">
+        <a href="#" class="nav-logo" aria-label="Sushant Kalamani, back to top">Sushant Kalamani</a>
         <div class="nav-links">
-            <a href="#about" data-cursor="link">About</a>
-            <a href="#experience" data-cursor="link">Experience</a>
-            <a href="#projects" data-cursor="link">Work</a>
-            <a href="#contact" data-cursor="link">Contact</a>
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#work">Work</a>
+            <a href="#lab">Lab</a>
+            <a href="#contact">Contact</a>
         </div>
-        <button class="nav-toggle" id="nav-toggle" data-cursor="link" aria-label="Menu">
+        <div class="nav-actions">
+            <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme">
+                <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+                <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </button>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
             <span></span>
             <span></span>
         </button>
+        </div>
     </nav>
 
     <!-- Mobile Menu -->
     <div class="mobile-menu" id="mobile-menu">
         <div class="mobile-menu-links">
-            <a href="#about" data-cursor="link">About</a>
-            <a href="#experience" data-cursor="link">Experience</a>
-            <a href="#projects" data-cursor="link">Work</a>
-            <a href="#contact" data-cursor="link">Contact</a>
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#work">Work</a>
+            <a href="#lab">Lab</a>
+            <a href="#contact">Contact</a>
         </div>
     </div>
 
@@ -69,15 +151,15 @@
         <!-- Hero -->
         <section class="hero" id="hero">
             <div class="hero-content">
-                <p class="hero-label reveal-text">Data Engineer &mdash; Building Toward ML Platform Engineering</p>
+                <p class="hero-label reveal-text">Data Engineer @ Plume &mdash; Data Systems &amp; AI</p>
                 <h1 class="hero-title">
                     <span class="line"><span class="line-inner">Sushant</span></span>
-                    <span class="line"><span class="line-inner">Kalamani</span></span>
+                    <span class="line"><span class="line-inner"><span class="name-mark">Kalamani</span></span></span>
                 </h1>
                 <div class="hero-bottom">
                     <div class="hero-tagline">
-                        <p class="reveal-text">I keep production data flowing at Plume &mdash;</p>
-                        <p class="reveal-text">Airflow, Spark, Databricks, incident response at scale.</p>
+                        <p class="reveal-text">I build <span class="mark">real-time data pipelines</span> and the tools that make</p>
+                        <p class="reveal-text">them easy to run &mdash; Spark, Airflow, Delta Lake, AI agents.</p>
                     </div>
                     <div class="hero-scroll">
                         <div class="scroll-line"></div>
@@ -88,57 +170,61 @@
         </section>
 
         <!-- Skills Marquee -->
-        <section class="marquee-section">
+        <section class="marquee-section" aria-label="Skills">
             <div class="marquee">
                 <div class="marquee-inner">
-                    <span>Apache Airflow</span><span class="marquee-dot"></span>
                     <span>Apache Spark</span><span class="marquee-dot"></span>
+                    <span>Scala</span><span class="marquee-dot"></span>
+                    <span>Apache Airflow</span><span class="marquee-dot"></span>
+                    <span>Delta Lake</span><span class="marquee-dot"></span>
+                    <span>EMR on EKS</span><span class="marquee-dot"></span>
                     <span>Databricks</span><span class="marquee-dot"></span>
                     <span>Kubernetes</span><span class="marquee-dot"></span>
-                    <span>Docker</span><span class="marquee-dot"></span>
+                    <span>AWS</span><span class="marquee-dot"></span>
+                    <span>GCP</span><span class="marquee-dot"></span>
+                    <span>Kafka</span><span class="marquee-dot"></span>
                     <span>Python</span><span class="marquee-dot"></span>
-                    <span>Scala</span><span class="marquee-dot"></span>
-                    <span>AWS SageMaker</span><span class="marquee-dot"></span>
-                    <span>PySpark</span><span class="marquee-dot"></span>
                     <span>SQL</span><span class="marquee-dot"></span>
-                    <span>ETL Pipelines</span><span class="marquee-dot"></span>
-                    <span>CI/CD</span><span class="marquee-dot"></span>
-                    <span>Apache Airflow</span><span class="marquee-dot"></span>
-                    <span>Apache Spark</span><span class="marquee-dot"></span>
-                    <span>Databricks</span><span class="marquee-dot"></span>
-                    <span>Kubernetes</span><span class="marquee-dot"></span>
-                    <span>Docker</span><span class="marquee-dot"></span>
-                    <span>Python</span><span class="marquee-dot"></span>
-                    <span>Scala</span><span class="marquee-dot"></span>
-                    <span>AWS SageMaker</span><span class="marquee-dot"></span>
-                    <span>PySpark</span><span class="marquee-dot"></span>
-                    <span>SQL</span><span class="marquee-dot"></span>
-                    <span>ETL Pipelines</span><span class="marquee-dot"></span>
-                    <span>CI/CD</span><span class="marquee-dot"></span>
+                    <span aria-hidden="true">Apache Spark</span><span class="marquee-dot"></span>
+                    <span aria-hidden="true">Scala</span><span class="marquee-dot"></span>
+                    <span aria-hidden="true">Apache Airflow</span><span class="marquee-dot"></span>
+                    <span aria-hidden="true">Delta Lake</span><span class="marquee-dot"></span>
+                    <span aria-hidden="true">EMR on EKS</span><span class="marquee-dot"></span>
+                    <span aria-hidden="true">Databricks</span><span class="marquee-dot"></span>
+                    <span aria-hidden="true">Kubernetes</span><span class="marquee-dot"></span>
+                    <span aria-hidden="true">AWS</span><span class="marquee-dot"></span>
+                    <span aria-hidden="true">GCP</span><span class="marquee-dot"></span>
+                    <span aria-hidden="true">Kafka</span><span class="marquee-dot"></span>
+                    <span aria-hidden="true">Python</span><span class="marquee-dot"></span>
+                    <span aria-hidden="true">SQL</span><span class="marquee-dot"></span>
                 </div>
             </div>
             <div class="marquee marquee-reverse">
                 <div class="marquee-inner">
+                    <span>Multi-Agent Systems</span><span class="marquee-dot"></span>
+                    <span>Claude Code</span><span class="marquee-dot"></span>
+                    <span>MCP</span><span class="marquee-dot"></span>
+                    <span>LLM Inference</span><span class="marquee-dot"></span>
+                    <span>vLLM</span><span class="marquee-dot"></span>
+                    <span>MLX</span><span class="marquee-dot"></span>
+                    <span>Quantization</span><span class="marquee-dot"></span>
+                    <span>Data Quality</span><span class="marquee-dot"></span>
+                    <span>Incident Response / RCA</span><span class="marquee-dot"></span>
                     <span>PostgreSQL</span><span class="marquee-dot"></span>
                     <span>MongoDB</span><span class="marquee-dot"></span>
-                    <span>Data Modeling</span><span class="marquee-dot"></span>
-                    <span>Incident Response</span><span class="marquee-dot"></span>
-                    <span>RCA / PIR</span><span class="marquee-dot"></span>
-                    <span>Shell Scripting</span><span class="marquee-dot"></span>
-                    <span>Git</span><span class="marquee-dot"></span>
-                    <span>Minikube</span><span class="marquee-dot"></span>
-                    <span>MySQL</span><span class="marquee-dot"></span>
-                    <span>MLflow</span><span class="marquee-dot"></span>
-                    <span>PostgreSQL</span><span class="marquee-dot"></span>
-                    <span>MongoDB</span><span class="marquee-dot"></span>
-                    <span>Data Modeling</span><span class="marquee-dot"></span>
-                    <span>Incident Response</span><span class="marquee-dot"></span>
-                    <span>RCA / PIR</span><span class="marquee-dot"></span>
-                    <span>Shell Scripting</span><span class="marquee-dot"></span>
-                    <span>Git</span><span class="marquee-dot"></span>
-                    <span>Minikube</span><span class="marquee-dot"></span>
-                    <span>MySQL</span><span class="marquee-dot"></span>
-                    <span>MLflow</span><span class="marquee-dot"></span>
+                    <span>CI/CD</span><span class="marquee-dot"></span>
+                    <span aria-hidden="true">Multi-Agent Systems</span><span class="marquee-dot"></span>
+                    <span aria-hidden="true">Claude Code</span><span class="marquee-dot"></span>
+                    <span aria-hidden="true">MCP</span><span class="marquee-dot"></span>
+                    <span aria-hidden="true">LLM Inference</span><span class="marquee-dot"></span>
+                    <span aria-hidden="true">vLLM</span><span class="marquee-dot"></span>
+                    <span aria-hidden="true">MLX</span><span class="marquee-dot"></span>
+                    <span aria-hidden="true">Quantization</span><span class="marquee-dot"></span>
+                    <span aria-hidden="true">Data Quality</span><span class="marquee-dot"></span>
+                    <span aria-hidden="true">Incident Response / RCA</span><span class="marquee-dot"></span>
+                    <span aria-hidden="true">PostgreSQL</span><span class="marquee-dot"></span>
+                    <span aria-hidden="true">MongoDB</span><span class="marquee-dot"></span>
+                    <span aria-hidden="true">CI/CD</span><span class="marquee-dot"></span>
                 </div>
             </div>
         </section>
@@ -146,36 +232,39 @@
         <!-- About -->
         <section class="about" id="about">
             <div class="container">
-                <div class="section-label reveal-text">(About)</div>
+                <h2 class="section-label reveal-text">(About)</h2>
                 <div class="about-content">
                     <div class="about-text">
-                        <h2 class="about-heading">
-                            <span class="line"><span class="line-inner">I build and ship production</span></span>
-                            <span class="line"><span class="line-inner">systems &mdash; pipelines, Spark jobs,</span></span>
-                            <span class="line"><span class="line-inner">internal tooling, and whatever</span></span>
-                            <span class="line"><span class="line-inner">else needs to work at scale.</span></span>
-                        </h2>
+                        <p class="about-heading">
+                            <span class="line"><span class="line-inner">I build production data</span></span>
+                            <span class="line"><span class="line-inner">systems &mdash; and the tools</span></span>
+                            <span class="line"><span class="line-inner">that make them easier to</span></span>
+                            <span class="line"><span class="line-inner">run, debug, and trust.</span></span>
+                        </p>
                         <div class="about-description">
-                            <p class="reveal-text">At Plume, I build and maintain production pipelines across Airflow, Databricks, and Spark that serve millions of devices. I handle first-line incident response, triage RCAs, and build internal tooling that reduces MTTR. Currently building toward ML Platform Engineering &mdash; bridging data infrastructure with model serving, GPU orchestration, and production ML systems.</p>
+                            <p class="reveal-text">At Plume I went from intern to full-time Data Engineer. I build Spark/Scala and Airflow pipelines that process <span class="mark">billions of rows a day</span> on AWS and GCP. I own them end to end: design, release, on-call, and root-cause analysis.</p>
+                            <p class="reveal-text">I also build AI tooling: multi-agent RCA, reusable debugging skills, source-checked runbooks, and an architecture map generated from 125 code repositories. These tools shorten the time from an alert to its root cause. On the side, I study LLM inference as a data systems problem: KV caches, batching, quantization, and serving engines.</p>
                             <p class="reveal-text about-philosophy">&ldquo;Knowing is not knowing. Using is knowing.&rdquo;</p>
                         </div>
                     </div>
                     <div class="about-image-wrap">
-                        <div class="about-image reveal-image">
-                            <img src="assets/picture.jpeg" alt="Sushant Kalamani">
-                        </div>
+                        <figure class="about-image">
+                            <img src="assets/sushant-kalamani.jpeg" width="1080" height="1080" loading="lazy" decoding="async" alt="Sushant Kalamani, Data Engineer at Plume, portrait photo">
+                            <span class="image-curtain" aria-hidden="true"></span>
+                            <figcaption class="visually-hidden">Sushant Kalamani — Data Engineer at Plume, Hyderabad</figcaption>
+                        </figure>
                         <div class="about-stats">
                             <div class="stat-item reveal-text">
-                                <span class="stat-num">01+</span>
-                                <span class="stat-desc">Year in<br>Production</span>
+                                <span class="stat-num">02</span>
+                                <span class="stat-desc">Years at<br>Plume</span>
                             </div>
                             <div class="stat-item reveal-text">
-                                <span class="stat-num">05+</span>
-                                <span class="stat-desc">Production<br>Systems</span>
+                                <span class="stat-num">08+</span>
+                                <span class="stat-desc">Production<br>Deployments</span>
                             </div>
                             <div class="stat-item reveal-text">
-                                <span class="stat-num">04+</span>
-                                <span class="stat-desc">Projects<br>Shipped</span>
+                                <span class="stat-num">125</span>
+                                <span class="stat-desc">Repos<br>Mapped</span>
                             </div>
                         </div>
                     </div>
@@ -186,104 +275,153 @@
         <!-- Experience -->
         <section class="experience" id="experience">
             <div class="container">
-                <div class="section-label reveal-text">(Experience)</div>
+                <h2 class="section-label reveal-text">(Experience)</h2>
                 <div class="experience-list">
                     <div class="exp-item">
                         <div class="exp-line"></div>
                         <div class="exp-header">
                             <div class="exp-role">
                                 <h3 class="reveal-text">Data Engineer</h3>
-                                <span class="exp-company reveal-text">Plume Design</span>
+                                <span class="exp-company reveal-text">Plume Design &middot; Full-time</span>
                             </div>
-                            <span class="exp-date reveal-text">Jan 2025 &mdash; Present</span>
+                            <span class="exp-date reveal-text">Jan 2026 &mdash; Present</span>
                         </div>
-                        <div class="exp-details">
-                            <p class="reveal-text">Serve as first-line incident responder for the data team &mdash; triaging production failures, writing RCAs, and resolving pipeline issues across Airflow and Databricks (Spark/Scala). Reduced investigation time by building a multi-agent RCA system that pulls context from Jira, Slack, code, and docs simultaneously.</p>
-                            <p class="reveal-text">Own the full PR lifecycle for production DAGs, Spark jobs, and Databricks notebooks. Successfully led Airflow migration across two major versions (1.x &rarr; 2.x &rarr; 3.x) with zero downtime to dependent pipelines.</p>
-                        </div>
+                        <ul class="exp-details">
+                            <li class="reveal-text">Built 7 Spark/Scala and Airflow pipelines that moved network analytics from <strong>daily batches to 15-minute and hourly updates</strong>. They run on 8+ production deployments, each writing a PII table and an anonymized table.</li>
+                            <li class="reveal-text">Moved legacy Databricks reporting jobs to Airflow on EMR on EKS. I validated <strong>23 output tables against production</strong> and traced every difference to a known cause.</li>
+                            <li class="reveal-text">Redesigned the data-freshness tracking table. I fixed a date bug at midnight and repartitioned the table while it was live in production, <strong>removing about 85 GiB of storage overhead (780k files)</strong>.</li>
+                            <li class="reveal-text">On-call for the data platform. I found root causes across Spark shuffle, Delta MERGE, Postgres bloat, DocumentDB I/O and Kubernetes sidecars. One example: a data-quality job went <strong>from 5&ndash;14 hours to under 7 minutes</strong>.</li>
+                            <li class="reveal-text">Led a production release across AWS and GCP: 16 releases and 123 file changes. I fixed 4 issues within hours of deploying and traced two of them to a gap in how fixes reached release branches.</li>
+                        </ul>
                     </div>
                     <div class="exp-item">
                         <div class="exp-line"></div>
                         <div class="exp-header">
                             <div class="exp-role">
-                                <h3 class="reveal-text">AI / ML Trainee</h3>
-                                <span class="exp-company reveal-text">Gradious</span>
+                                <h3 class="reveal-text">Data Engineering Intern</h3>
+                                <span class="exp-company reveal-text">Plume Design &middot; Internship</span>
                             </div>
-                            <span class="exp-date reveal-text">Mar 2024 &mdash; Dec 2024</span>
+                            <span class="exp-date reveal-text">Jan 2025 &mdash; Dec 2025</span>
                         </div>
-                        <div class="exp-details">
-                            <p class="reveal-text">Designed and shipped end-to-end ML pipelines &mdash; from data preprocessing through model evaluation &mdash; using Pandas, NumPy, and Scikit-learn. Focused on feature engineering, experiment reproducibility, and building intuition for production-grade ML workflows.</p>
-                        </div>
+                        <ul class="exp-details">
+                            <li class="reveal-text">First-line incident responder for the data team. I triaged production failures, wrote RCAs, and fixed pipeline issues across Airflow and Databricks (Spark/Scala).</li>
+                            <li class="reveal-text">Helped upgrade Airflow across two major versions (1.x &rarr; 2.x &rarr; 3.x) with no downtime for dependent pipelines.</li>
+                            <li class="reveal-text">Top committer on Project Lumos, an open-source metadata toolkit for DataHub (ingestion, lineage, RBAC, data quality).</li>
+                        </ul>
                     </div>
                     <div class="exp-item">
                         <div class="exp-line"></div>
                         <div class="exp-header">
                             <div class="exp-role">
-                                <h3 class="reveal-text">B.Tech &mdash; ECE</h3>
+                                <h3 class="reveal-text">B.Tech &mdash; Electronics &amp; Computer Engineering</h3>
                                 <span class="exp-company reveal-text">Walchand Institute of Technology</span>
                             </div>
                             <span class="exp-date reveal-text">2022 &mdash; 2025</span>
                         </div>
-                        <div class="exp-details">
-                            <p class="reveal-text">8.9 CGPA. Led Smart India Hackathon 2023 team &mdash; call sentiment analysis system. IBM Data Science Specialization (10 courses, Coursera).</p>
-                        </div>
+                        <ul class="exp-details">
+                            <li class="reveal-text">8.9 CGPA. Led a Smart India Hackathon 2023 team (call sentiment analysis). IBM Data Science Specialization (10 courses).</li>
+                        </ul>
                     </div>
                     <div class="exp-item"><div class="exp-line"></div></div>
                 </div>
             </div>
         </section>
 
-        <!-- Projects -->
-        <section class="projects" id="projects">
+        <!-- Case Studies -->
+        <section class="work" id="work">
             <div class="container">
-                <div class="section-label reveal-text">(Selected Work)</div>
-                <div class="project-list">
-                    <a href="https://github.com/goyal-chintan/project-lumos" target="_blank" rel="noopener" class="project-row" data-cursor="project">
-                        <div class="project-line"></div>
-                        <div class="project-row-inner">
-                            <span class="project-index">01</span>
-                            <div class="project-info">
-                                <h3 class="project-name">Project Lumos</h3>
-                                <p class="project-desc">Co-built (team of 3) a production metadata management toolkit for DataHub at Plume &mdash; unified CLI for ingestion, lineage tracking, RBAC, and data quality checks across CSV, Parquet, and MongoDB sources. Open-sourced to improve data discoverability across the org.</p>
-                            </div>
-                            <div class="project-tags"><span>Python</span><span>DataHub</span><span>Open Source</span><span>Plume</span></div>
-                            <div class="project-arrow">&nearr;</div>
+                <h2 class="section-label reveal-text">(Selected Work)</h2>
+                <div class="case-grid">
+                    <article class="case-card case-card--wide" data-reveal>
+                        <div class="case-top">
+                            <span class="case-index">01</span>
+                            <span class="case-kind">Developer Platform &middot; Co-built at Plume</span>
                         </div>
-                    </a>
-                    <a class="project-row" data-cursor="project">
+                        <h3 class="case-title">Weave &mdash; a living architecture map</h3>
+                        <p class="case-desc">An interactive, zoomable map of a 125-repo Wi-Fi/IoT platform, <em>generated from code</em>, not drawn by hand. Each repo gets an evidence card tied to a specific commit. The cards are joined across HTTP, Kafka and gRPC into diagrams with request-flow playback. Links that code can't prove are marked as unverified, not hidden. I led the sweep-and-merge sprint with parallel AI agent teams: 8 read-only verifiers and a 6-agent bug hunt, all in one day.</p>
+                        <div class="case-metrics">
+                            <div><span class="metric-num">123</span><span class="metric-label">Repos swept into evidence cards</span></div>
+                            <div><span class="metric-num">207</span><span class="metric-label">Service-to-service links, each backed by code</span></div>
+                            <div><span class="metric-num">14</span><span class="metric-label">AI agents run in one day: 8 verifiers and a 6-agent bug hunt</span></div>
+                        </div>
+                        <div class="case-tags"><span>JavaScript</span><span>Node.js</span><span>Multi-Agent AI</span><span>Vitest</span><span>Knowledge Graph</span></div>
+                    </article>
+
+                    <article class="case-card" data-reveal>
+                        <div class="case-top">
+                            <span class="case-index">02</span>
+                            <span class="case-kind">Near-Real-Time Analytics</span>
+                        </div>
+                        <h3 class="case-title">From daily to 15-minute network analytics</h3>
+                        <p class="case-desc">Replaced daily batch jobs with 7 Spark/Scala pipelines that run hourly or every 15 minutes. Each writes a PII table and an anonymized Delta table, with checks against the old jobs column by column. Along the way I fixed parser bugs that silently nulled fields, and renamed the largest production tables in place.</p>
+                        <div class="case-metrics">
+                            <div><span class="metric-num">7</span><span class="metric-label">Pipelines</span></div>
+                            <div><span class="metric-num">96&times;</span><span class="metric-label">Fresher data (daily &rarr; 15 min)</span></div>
+                            <div><span class="metric-num">8+</span><span class="metric-label">Prod deployments</span></div>
+                        </div>
+                        <div class="case-tags"><span>Scala</span><span>Spark</span><span>Airflow</span><span>Delta Lake</span><span>EMR on EKS</span></div>
+                    </article>
+
+                    <article class="case-card" data-reveal>
+                        <div class="case-top">
+                            <span class="case-index">03</span>
+                            <span class="case-kind">Lakehouse Performance</span>
+                        </div>
+                        <h3 class="case-title">Data-freshness &amp; Delta storage redesign</h3>
+                        <p class="case-desc">Fixed a midnight bug that labelled data with the wrong date, and replaced a daily-only freshness calculation. I repartitioned the table live in production with backup and validation steps. I also built a daily OPTIMIZE / Z-ORDER / TTL maintenance DAG, and on the way found a 1.1M-task OPTIMIZE job and a race between writers.</p>
+                        <div class="case-metrics">
+                            <div><span class="metric-num">85 GiB</span><span class="metric-label">Removed (about 180 MB left)</span></div>
+                            <div><span class="metric-num">780k</span><span class="metric-label">Files vacuumed</span></div>
+                            <div><span class="metric-num">14</span><span class="metric-label">Tables auto-maintained</span></div>
+                        </div>
+                        <div class="case-tags"><span>Delta Lake</span><span>Spark</span><span>Athena</span><span>Glue</span></div>
+                    </article>
+
+                    <article class="case-card case-card--wide" data-reveal>
+                        <div class="case-top">
+                            <span class="case-index">04</span>
+                            <span class="case-kind">Production Debugging &amp; Migrations</span>
+                        </div>
+                        <h3 class="case-title">Root causes, not workarounds</h3>
+                        <ul class="case-list">
+                            <li><strong>Lost streaming data:</strong> replayed batches were landing in the next 15-minute folder, so ingestion read stale data and the real batch was skipped. That dropped readings for millions of locations each quarter-hour. Fixed by re-reading recent folders and adjusting the schedule offset.</li>
+                            <li><strong>32 TiB Postgres bloat:</strong> traced a chain from stalled autovacuum to timed-out DELETEs to 47.9B dead rows. Proposed dropping whole date partitions instead of deleting rows.</li>
+                            <li><strong>Spark at scale:</strong> fixed an AQE small-files problem (10k partitions for a 56 MB result), shuffle spill saturating EBS disks, disk-full errors during Delta MERGE, and a Fluentd sidecar OOM that marked successful jobs as FAILED.</li>
+                            <li><strong>Databricks &rarr; EMR on EKS:</strong> moved reporting to Airflow on EMR on EKS and validated 23 tables against production, with every difference explained.</li>
+                        </ul>
+                        <div class="case-metrics">
+                            <div><span class="metric-num">7 min</span><span class="metric-label">Data-quality job runtime, down from 5&ndash;14 hours</span></div>
+                            <div><span class="metric-num">1.35B</span><span class="metric-label">Rows/day in the largest table analysed</span></div>
+                            <div><span class="metric-num">32 TiB</span><span class="metric-label">Bloated Postgres table traced to its root cause</span></div>
+                        </div>
+                        <div class="case-tags"><span>Spark</span><span>PostgreSQL</span><span>Kubernetes</span><span>CloudWatch</span><span>Airflow</span></div>
+                    </article>
+                </div>
+
+                <h2 class="section-label section-label--sub reveal-text">(More Projects)</h2>
+                <div class="project-list">
+                    <div class="project-row">
                         <div class="project-line"></div>
                         <div class="project-row-inner">
-                            <span class="project-index">02</span>
+                            <span class="project-index">05</span>
                             <div class="project-info">
-                                <h3 class="project-name">Multi-Agent RCA System</h3>
-                                <p class="project-desc">Engineered a 5-agent incident investigation system that pulls context from Jira, Slack, codebase, and Confluence simultaneously &mdash; then synthesizes findings using adversarial reasoning. Reduced RCA investigation time from hours to minutes.</p>
+                                <h3 class="project-name">Multi-Agent RCA &amp; Agent Skills</h3>
+                                <p class="project-desc">A 5-agent incident-investigation system: an orchestrator plus read-only Jira, Slack, code and docs agents that read the code at the exact deployed tag. It is packaged as reusable skills (Airflow URL &rarr; EMR job logs, runbook writer) and used to produce 200+ checked runbook pages. Investigations that took hours now take minutes.</p>
                             </div>
                             <div class="project-tags"><span>Claude Code</span><span>MCP</span><span>Agentic AI</span></div>
-                            <div class="project-arrow">&nearr;</div>
+                            <div class="project-arrow" aria-hidden="true">&rarr;</div>
                         </div>
-                    </a>
-                    <a class="project-row" data-cursor="project">
+                    </div>
+                    <a href="https://github.com/goyal-chintan/project-lumos" target="_blank" rel="noopener" class="project-row">
                         <div class="project-line"></div>
                         <div class="project-row-inner">
-                            <span class="project-index">03</span>
+                            <span class="project-index">06</span>
                             <div class="project-info">
-                                <h3 class="project-name">opsPilot</h3>
-                                <p class="project-desc">Hands-on Kubernetes lab &mdash; running Ollama inference on minikube with persistent storage, service networking, and ConfigMaps. Building the muscle memory for ML Platform Engineering: container orchestration, model serving, and infrastructure-as-code.</p>
+                                <h3 class="project-name">Project Lumos</h3>
+                                <p class="project-desc">Open-source metadata toolkit for DataHub, built by a team of 3 where I was the top committer. One CLI handles ingestion from CSV, Parquet, Avro, S3, MongoDB and Postgres, plus lineage, ownership/RBAC, versioning and data-quality checks.</p>
                             </div>
-                            <div class="project-tags"><span>Kubernetes</span><span>Docker</span><span>Ollama</span><span>MLOps</span></div>
-                            <div class="project-arrow">&nearr;</div>
-                        </div>
-                    </a>
-                    <a class="project-row" data-cursor="project">
-                        <div class="project-line"></div>
-                        <div class="project-row-inner">
-                            <span class="project-index">04</span>
-                            <div class="project-info">
-                                <h3 class="project-name">Restaurant Recommender</h3>
-                                <p class="project-desc">Built a hybrid recommendation engine combining collaborative filtering with content-based signals from user reviews. Focused on feature engineering and evaluation methodology &mdash; understanding the full model lifecycle end-to-end.</p>
-                            </div>
-                            <div class="project-tags"><span>ML</span><span>Python</span><span>Scikit-learn</span></div>
-                            <div class="project-arrow">&nearr;</div>
+                            <div class="project-tags"><span>Python</span><span>DataHub</span><span>Open Source</span></div>
+                            <div class="project-arrow" aria-hidden="true">&nearr;</div>
                         </div>
                     </a>
                     <div class="project-row"><div class="project-line"></div></div>
@@ -291,24 +429,64 @@
             </div>
         </section>
 
+        <!-- Data Systems Lab -->
+        <section class="lab" id="lab">
+            <div class="container">
+                <h2 class="section-label reveal-text">(Data Systems Lab)</h2>
+                <p class="lab-heading">
+                    <span class="line"><span class="line-inner">LLM inference is a</span></span>
+                    <span class="line"><span class="line-inner">data systems problem.</span></span>
+                </p>
+                <div class="lab-grid">
+                    <a href="https://github.com/sushantkalamani/explore-llm" target="_blank" rel="noopener" class="lab-card" data-reveal>
+                        <span class="lab-kind">Benchmark &nearr;</span>
+                        <h3>Sarvam-1 on Apple Silicon</h3>
+                        <p>Compared MLX and Hugging Face Transformers on an M2 Pro across fp16, 8-bit and 4-bit, and different batch sizes. Quantization was the biggest lever. Throughput plateaued after batch size 4, and I say clearly where I haven't profiled yet.</p>
+                        <div class="lab-stats">
+                            <div><strong>~7&times;</strong><span>faster TTFT, 4-bit vs fp16</span></div>
+                            <div><strong>3.1&times;</strong><span>throughput, batch 1 &rarr; 4</span></div>
+                        </div>
+                    </a>
+                    <div class="lab-card" data-reveal>
+                        <span class="lab-kind">Deep-dive</span>
+                        <h3>Inside the vLLM engine</h3>
+                        <p>A 49-question study guide across 20 subsystems of vLLM's v1 engine: PagedAttention and block tables, the KV-cache lifecycle, prefix caching, continuous batching, chunked prefill, preemption, speculative decoding, and tensor/pipeline/expert parallelism. Each question is tied to the source files that answer it.</p>
+                        <div class="lab-stats">
+                            <div><strong>49</strong><span>questions</span></div>
+                            <div><strong>20</strong><span>subsystems mapped</span></div>
+                        </div>
+                    </div>
+                    <div class="lab-card" data-reveal>
+                        <span class="lab-kind">First principles</span>
+                        <h3>Transformers, read for inference</h3>
+                        <p>Working through <em>Attention Is All You Need</em> with a focus on serving: KV-cache memory math, why prefill is limited by compute and decode by memory bandwidth, and how batching is capped by cache size. I also built makemore from scratch, going from bigram to MLP to Transformer.</p>
+                        <div class="lab-stats">
+                            <div><strong>KV</strong><span>cache math</span></div>
+                            <div><strong>n&sup2;</strong><span>attention cost</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- Contact -->
         <section class="contact" id="contact">
             <div class="container">
-                <div class="section-label reveal-text">(Contact)</div>
+                <h2 class="section-label section-label--center reveal-text">(Contact)</h2>
                 <div class="contact-content">
-                    <h2 class="contact-heading">
+                    <p class="contact-heading">
                         <span class="line"><span class="line-inner">Let's build</span></span>
-                        <span class="line"><span class="line-inner">something together</span></span>
-                    </h2>
-                    <p class="contact-sub reveal-text">Open to Data Engineering and ML Platform Engineering roles &mdash; especially teams working on pipeline infrastructure, model serving, or production ML systems.</p>
+                        <span class="line"><span class="line-inner">something <span class="name-mark">together</span></span></span>
+                    </p>
+                    <p class="contact-sub reveal-text">Open to Data Engineering and Data Systems roles, especially on teams building large-scale pipelines, lakehouse platforms, or the data infrastructure behind AI products.</p>
                     <div class="contact-cta">
-                        <a href="mailto:sushantkalamani@gmail.com" class="magnetic-btn" data-cursor="link">
+                        <a href="mailto:sushantkalamani@gmail.com" class="magnetic-btn">
                             <span class="btn-text">sushantkalamani@gmail.com</span>
                             <span class="btn-fill"></span>
                         </a>
                         <div class="contact-socials">
-                            <a href="https://github.com/sushantkalamani" target="_blank" rel="noopener" class="social-link" data-cursor="link">GitHub &nearr;</a>
-                            <a href="https://www.linkedin.com/in/sushantkalamani/" target="_blank" rel="noopener" class="social-link" data-cursor="link">LinkedIn &nearr;</a>
+                            <a href="https://github.com/sushantkalamani" target="_blank" rel="noopener me" class="social-link">GitHub &nearr;</a>
+                            <a href="https://www.linkedin.com/in/sushantkalamani/" target="_blank" rel="noopener me" class="social-link">LinkedIn &nearr;</a>
                         </div>
                     </div>
                 </div>
@@ -317,13 +495,12 @@
 
         <footer class="footer">
             <div class="container footer-inner">
-                <span>&copy; 2026 Sushant Kalamani</span>
-                <span>Designed & Built from scratch</span>
+                <span>&copy; 2026 Sushant Kalamani &middot; Data Engineer, Hyderabad</span>
+                <span>Designed &amp; built from scratch</span>
             </div>
         </footer>
     </main>
 
-    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
     <script src="js/app.js"></script>
